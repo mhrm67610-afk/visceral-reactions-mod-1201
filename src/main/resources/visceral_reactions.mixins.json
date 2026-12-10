@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.aztech.visceralreactions.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "visceral_reactions.refmap.json",
+  "mixins": [],
+  "client": [
+    "HitReactionsMixin",
+    "ActiveRagdollsMixin",
+    "HumanoidModelMixin",
+    "LivingEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
